@@ -1,91 +1,91 @@
 [00:00:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
-[00:00:40] watch.py rc=0 0s
-[00:01:10] scan.py rc=0 29s | 3Nq1Tk: SKIP at facts - rugcheck down/unindexed: 400 Client Error: Bad Request for url: https://api.rugcheck.xyz/v1/tokens/3Nq1Tk | 2bomSe: SKIP at facts - rugcheck down/unindexed: 400 Client Error: Bad Request for url: https://api.rugcheck.xyz/v1/tokens/2bomSe
-[00:01:10] x_fetch_apify.py rc=0 0s
-[00:01:10] judge_x.py rc=0 0s
-[00:01:14] dashboard.py rc=0 4s
+[00:00:41] watch.py rc=0 0s
+[00:00:43] scan.py rc=0 3s
+[00:00:44] x_fetch_apify.py rc=0 0s
+[00:00:44] judge_x.py rc=0 0s
+[00:00:48] dashboard.py rc=0 4s
 [00:10:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
-[00:10:40] watch.py rc=0 0s
-[00:10:40] x_fetch_apify.py rc=0 0s
+[00:10:41] watch.py rc=0 0s
+[00:10:41] x_fetch_apify.py rc=0 0s
 [00:10:41] judge_x.py rc=0 0s
 [00:10:45] dashboard.py rc=0 4s
 [00:20:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
-[00:20:40] watch.py rc=0 0s
+[00:20:41] watch.py rc=0 0s
 [00:20:41] x_fetch_apify.py rc=0 0s
 [00:20:41] judge_x.py rc=0 0s
-[00:20:45] dashboard.py rc=0 4s
-[00:30:41] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
+[00:20:46] dashboard.py rc=0 4s
+[00:30:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
 [00:30:41] watch.py rc=0 0s
-[00:30:56] scan.py rc=0 15s | 4BoHVj: SKIP at facts - rugcheck down/unindexed: 400 Client Error: Bad Request for url: https://api.rugcheck.xyz/v1/tokens/4BoHVj | BmtFA8: SKIP at facts - rugcheck down/unindexed: 400 Client Error: Bad Request for url: https://api.rugcheck.xyz/v1/tokens/BmtFA8 | 99L93D: SKIP at facts - rugcheck down/unindexed: 400 Client Error: Bad Request for url: https://api.rugcheck.xyz/v1/tokens/99L93D
-[00:30:57] x_fetch_apify.py rc=0 0s
-[00:30:57] judge_x.py rc=0 0s
-[00:31:01] dashboard.py rc=0 4s
-[00:40:41] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
-[00:40:41] watch.py rc=0 0s
-[00:40:41] x_fetch_apify.py rc=0 0s
+[00:31:03] scan.py rc=0 23s | Winston: 13b ok: bundlers 7.8%, largest cluster 11.9% (0 pool/exchange/vesting cluster(s) ignored)
+[00:31:04] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
+[00:31:04] judge_x.py rc=0 0s
+[00:31:08] dashboard.py rc=0 4s
+[00:40:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
+[00:40:40] watch.py rc=0 0s
+[00:40:41] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
 [00:40:41] judge_x.py rc=0 0s
-[00:40:46] dashboard.py rc=0 4s
+[00:40:45] dashboard.py rc=0 4s
 [00:50:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
 [00:50:40] watch.py rc=0 0s
-[00:50:41] x_fetch_apify.py rc=0 0s
+[00:50:41] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
 [00:50:41] judge_x.py rc=0 0s
 [00:50:45] dashboard.py rc=0 4s
-[01:00:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
+[01:00:41] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
 [01:00:41] watch.py rc=0 0s
-[01:01:38] scan.py rc=0 57s | 3y4NQG: SKIP at facts - rugcheck down/unindexed: 400 Client Error: Bad Request for url: https://api.rugcheck.xyz/v1/tokens/3y4NQG | 9pZAm3: SKIP at facts - rugcheck down/unindexed: 400 Client Error: Bad Request for url: https://api.rugcheck.xyz/v1/tokens/9pZAm3 | 569Mcf: SKIP at facts - rugcheck down/unindexed: HTTPSConnectionPool(host='api.rugcheck.xyz', port=443): Read timed out. (read ti | AFDaGY: SKIP at facts - rugcheck down/unindexed: 400 Client Error: Bad Request for url: https://api.rugc
-[01:01:38] x_fetch_apify.py rc=0 0s
-[01:01:39] judge_x.py rc=0 0s
-[01:01:43] dashboard.py rc=0 4s
-[01:10:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
-[01:10:40] watch.py rc=0 0s
-[01:10:41] x_fetch_apify.py rc=0 0s
-[01:10:41] judge_x.py rc=0 0s
-[01:10:45] dashboard.py rc=0 4s
+[01:00:45] scan.py rc=0 4s
+[01:00:46] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
+[01:00:46] judge_x.py rc=0 1s
+[01:00:52] dashboard.py rc=0 5s
+[01:10:41] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
+[01:10:41] watch.py rc=0 0s
+[01:10:41] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
+[01:10:42] judge_x.py rc=0 0s
+[01:10:46] dashboard.py rc=0 4s
 [01:20:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
 [01:20:41] watch.py rc=0 0s
-[01:20:41] x_fetch_apify.py rc=0 0s
+[01:20:41] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
 [01:20:41] judge_x.py rc=0 0s
 [01:20:45] dashboard.py rc=0 4s
-[01:30:41] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
-[01:30:41] watch.py rc=0 0s
-[01:31:04] scan.py rc=0 23s | AUDb2U: SKIP at facts - rugcheck down/unindexed: 400 Client Error: Bad Request for url: https://api.rugcheck.xyz/v1/tokens/AUDb2U | 7Qc8aX: SKIP at facts - rugcheck down/unindexed: 400 Client Error: Bad Request for url: https://api.rugcheck.xyz/v1/tokens/7Qc8aX
-[01:31:04] x_fetch_apify.py rc=0 0s
-[01:31:04] judge_x.py rc=0 0s
-[01:31:08] dashboard.py rc=0 4s
-[01:40:41] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
-[01:40:41] watch.py rc=0 0s
-[01:40:41] x_fetch_apify.py rc=0 0s
-[01:40:42] judge_x.py rc=0 0s
-[01:40:46] dashboard.py rc=0 4s
+[01:30:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
+[01:30:40] watch.py rc=0 0s
+[01:30:43] scan.py rc=0 3s
+[01:30:44] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
+[01:30:44] judge_x.py rc=0 0s
+[01:30:48] dashboard.py rc=0 4s
+[01:40:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
+[01:40:40] watch.py rc=0 0s
+[01:40:41] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
+[01:40:41] judge_x.py rc=0 0s
+[01:40:45] dashboard.py rc=0 4s
 [01:50:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
-[01:50:40] watch.py rc=0 0s
-[01:50:40] x_fetch_apify.py rc=0 0s
+[01:50:41] watch.py rc=0 0s
+[01:50:41] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
 [01:50:41] judge_x.py rc=0 0s
-[01:50:45] dashboard.py rc=0 4s
+[01:50:46] dashboard.py rc=0 4s
 [02:00:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
-[02:00:40] watch.py rc=0 0s
-[02:00:43] scan.py rc=0 3s | 9qZrHq: SKIP at facts - rugcheck down/unindexed: 502 Server Error: Bad Gateway for url: https://api.rugcheck.xyz/v1/tokens/9qZrHq | 4tE4fQ: SKIP at facts - rugcheck down/unindexed: 502 Server Error: Bad Gateway for url: https://api.rugcheck.xyz/v1/tokens/4tE4fQ | CMfGCU: SKIP at facts - rugcheck down/unindexed: 502 Server Error: Bad Gateway for url: https://api.rugcheck.xyz/v1/tokens/CMfGCU | pvyZoi: SKIP at facts - rugcheck down/unindexed: 502 Server Error: Bad Gateway for url: https://api.rugc
-[02:00:44] x_fetch_apify.py rc=0 0s
+[02:00:41] watch.py rc=0 0s
+[02:00:44] scan.py rc=0 3s
+[02:00:44] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
 [02:00:44] judge_x.py rc=0 0s
 [02:00:48] dashboard.py rc=0 4s
 [02:10:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
 [02:10:40] watch.py rc=0 0s
-[02:10:40] x_fetch_apify.py rc=0 0s
+[02:10:41] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
 [02:10:41] judge_x.py rc=0 0s
 [02:10:45] dashboard.py rc=0 4s
-[02:20:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
-[02:20:40] watch.py rc=0 0s
-[02:20:41] x_fetch_apify.py rc=0 0s
-[02:20:41] judge_x.py rc=0 0s
-[02:20:45] dashboard.py rc=0 4s
+[02:20:41] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
+[02:20:41] watch.py rc=0 0s
+[02:20:41] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
+[02:20:42] judge_x.py rc=0 0s
+[02:20:46] dashboard.py rc=0 4s
 [02:30:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
 [02:30:41] watch.py rc=0 0s
-[02:30:43] scan.py rc=0 2s | 4nTd5y: SKIP at facts - rugcheck down/unindexed: 502 Server Error: Bad Gateway for url: https://api.rugcheck.xyz/v1/tokens/4nTd5y | HeopnB: SKIP at facts - rugcheck down/unindexed: 502 Server Error: Bad Gateway for url: https://api.rugcheck.xyz/v1/tokens/HeopnB | Bt7mTo: SKIP at facts - rugcheck down/unindexed: 502 Server Error: Bad Gateway for url: https://api.rugcheck.xyz/v1/tokens/Bt7mTo
-[02:30:43] x_fetch_apify.py rc=0 0s
-[02:30:43] judge_x.py rc=0 0s
-[02:30:47] dashboard.py rc=0 4s
-[02:40:40] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
-[02:40:40] watch.py rc=0 0s
-[02:40:40] x_fetch_apify.py rc=0 0s
-[02:40:41] judge_x.py rc=0 0s
-[02:40:45] dashboard.py rc=0 4s
+[02:30:43] scan.py rc=0 2s
+[02:30:44] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
+[02:30:44] judge_x.py rc=0 0s
+[02:30:48] dashboard.py rc=0 4s
+[02:40:41] bot_listener.py --once rc=0 0s | listener --once: off (DESK_TG_COMMANDS != 1; box listener is primary)
+[02:40:41] watch.py rc=0 0s
+[02:40:41] x_fetch_apify.py rc=0 1s | Winston: SOURCE DOWN: Apify (HTTP 401), X fetch skipped (still queued)
+[02:40:42] judge_x.py rc=0 0s
+[02:40:46] dashboard.py rc=0 4s
