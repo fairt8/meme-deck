@@ -1,47 +1,28 @@
 {
  "month": "2026-12",
- "calls": 443,
+ "calls": 445,
  "cache": {
-  "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump": {
-   "ts": 1796148075.3944366,
+  "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": {
+   "ts": 1796266856.68645,
    "res": {
-    "bundler_pct": 1.73,
+    "bundler_pct": 8.81,
     "status": "pass",
-    "max_cluster_pct": "<=16.13",
-    "reason": "13b ok: bundlers 1.7%, all clusters 16.1% total"
+    "max_cluster_pct": "<=8.30",
+    "reason": "13b ok: bundlers 8.8%, all clusters 8.3% total"
    }
   },
-  "2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump": {
-   "ts": 1796155272.929887,
+  "FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump": {
+   "ts": 1796328068.1641629,
    "res": {
-    "bundler_pct": 2.47,
-    "max_cluster_pct": 58.3,
-    "status": "kill",
-    "reason": "13b: one holder cluster holds 58.3% of supply (> 20%; tags funding_window,intermediary,team,wallet)"
-   }
-  },
-  "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump": {
-   "ts": 1796182258.5616496,
-   "res": {
-    "bundler_pct": 5.13,
+    "bundler_pct": 0.22,
     "status": "pass",
-    "max_cluster_pct": "<=13.50",
-    "reason": "13b ok: bundlers 5.1%, all clusters 13.5% total"
-   }
-  },
-  "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump": {
-   "ts": 1796234464.8259456,
-   "res": {
-    "bundler_pct": 4.5,
-    "max_cluster_pct": 12.72,
-    "status": "pass",
-    "reason": "13b ok: bundlers 4.5%, largest cluster 12.7% (0 pool/exchange/vesting cluster(s) ignored)"
+    "max_cluster_pct": "<=14.78",
+    "reason": "13b ok: bundlers 0.2%, all clusters 14.8% total"
    }
   }
  },
  "stamps": [
-  1796234464.140754,
-  1796234464.384803
+  1796328067.940195
  ],
- "quota_remaining": 973
+ "quota_remaining": 963
 }
