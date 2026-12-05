@@ -1,28 +1,47 @@
 {
  "month": "2026-12",
- "calls": 445,
+ "calls": 451,
  "cache": {
-  "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": {
-   "ts": 1796266856.68645,
+  "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump": {
+   "ts": 1796360457.6384091,
    "res": {
-    "bundler_pct": 8.81,
-    "status": "pass",
-    "max_cluster_pct": "<=8.30",
-    "reason": "13b ok: bundlers 8.8%, all clusters 8.3% total"
+    "bundler_pct": 9.36,
+    "max_cluster_pct": 75.97,
+    "status": "kill",
+    "reason": "13b: one holder cluster holds 76.0% of supply (> 20%; tags funding_window,intermediary,wallet)"
    }
   },
-  "FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump": {
-   "ts": 1796328068.1641629,
+  "6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump": {
+   "ts": 1796401882.7194004,
    "res": {
-    "bundler_pct": 0.22,
+    "bundler_pct": 0.0,
     "status": "pass",
-    "max_cluster_pct": "<=14.78",
-    "reason": "13b ok: bundlers 0.2%, all clusters 14.8% total"
+    "max_cluster_pct": "<=10.46",
+    "reason": "13b ok: bundlers 0.0%, all clusters 10.5% total"
+   }
+  },
+  "vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME": {
+   "ts": 1796412685.0673473,
+   "res": {
+    "bundler_pct": 48.9,
+    "status": "kill",
+    "max_cluster_pct": null,
+    "reason": "13b: bundlers hold 48.9% of supply (> 20%)"
+   }
+  },
+  "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump": {
+   "ts": 1796423460.3052585,
+   "res": {
+    "bundler_pct": 9.09,
+    "max_cluster_pct": 37.44,
+    "status": "kill",
+    "reason": "13b: one holder cluster holds 37.4% of supply (> 20%; tags funding_window,intermediary,wallet)"
    }
   }
  },
  "stamps": [
-  1796328067.940195
+  1796423460.0231297,
+  1796423460.1660771
  ],
- "quota_remaining": 963
+ "quota_remaining": 945
 }
