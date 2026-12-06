@@ -1,47 +1,38 @@
 {
  "month": "2026-12",
- "calls": 451,
+ "calls": 456,
  "cache": {
-  "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump": {
-   "ts": 1796360457.6384091,
-   "res": {
-    "bundler_pct": 9.36,
-    "max_cluster_pct": 75.97,
-    "status": "kill",
-    "reason": "13b: one holder cluster holds 76.0% of supply (> 20%; tags funding_window,intermediary,wallet)"
-   }
-  },
-  "6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump": {
-   "ts": 1796401882.7194004,
+  "4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump": {
+   "ts": 1796490072.9836533,
    "res": {
     "bundler_pct": 0.0,
     "status": "pass",
-    "max_cluster_pct": "<=10.46",
-    "reason": "13b ok: bundlers 0.0%, all clusters 10.5% total"
+    "max_cluster_pct": "<=10.74",
+    "reason": "13b ok: bundlers 0.0%, all clusters 10.7% total"
    }
   },
-  "vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME": {
-   "ts": 1796412685.0673473,
+  "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": {
+   "ts": 1796506260.804118,
    "res": {
-    "bundler_pct": 48.9,
-    "status": "kill",
-    "max_cluster_pct": null,
-    "reason": "13b: bundlers hold 48.9% of supply (> 20%)"
+    "bundler_pct": 5.05,
+    "max_cluster_pct": 7.96,
+    "status": "pass",
+    "reason": "13b ok: bundlers 5.0%, largest cluster 8.0% (0 pool/exchange/vesting cluster(s) ignored)"
    }
   },
-  "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump": {
-   "ts": 1796423460.3052585,
+  "9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump": {
+   "ts": 1796513467.065437,
    "res": {
-    "bundler_pct": 9.09,
-    "max_cluster_pct": 37.44,
+    "bundler_pct": 5.48,
+    "max_cluster_pct": 47.29,
     "status": "kill",
-    "reason": "13b: one holder cluster holds 37.4% of supply (> 20%; tags funding_window,intermediary,wallet)"
+    "reason": "13b: one holder cluster holds 47.3% of supply (> 20%; tags funding_window,intermediary,wallet)"
    }
   }
  },
  "stamps": [
-  1796423460.0231297,
-  1796423460.1660771
+  1796513466.6219275,
+  1796513466.8295026
  ],
- "quota_remaining": 945
+ "quota_remaining": 938
 }
