@@ -1,34 +1,7 @@
 {
  "month": "2026-12",
- "calls": 459,
+ "calls": 461,
  "cache": {
-  "4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump": {
-   "ts": 1796490072.9836533,
-   "res": {
-    "bundler_pct": 0.0,
-    "status": "pass",
-    "max_cluster_pct": "<=10.74",
-    "reason": "13b ok: bundlers 0.0%, all clusters 10.7% total"
-   }
-  },
-  "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": {
-   "ts": 1796506260.804118,
-   "res": {
-    "bundler_pct": 5.05,
-    "max_cluster_pct": 7.96,
-    "status": "pass",
-    "reason": "13b ok: bundlers 5.0%, largest cluster 8.0% (0 pool/exchange/vesting cluster(s) ignored)"
-   }
-  },
-  "9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump": {
-   "ts": 1796513467.065437,
-   "res": {
-    "bundler_pct": 5.48,
-    "max_cluster_pct": 47.29,
-    "status": "kill",
-    "reason": "13b: one holder cluster holds 47.3% of supply (> 20%; tags funding_window,intermediary,wallet)"
-   }
-  },
   "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump": {
    "ts": 1796571068.0840046,
    "res": {
@@ -46,10 +19,20 @@
     "max_cluster_pct": null,
     "reason": "13b: bundlers hold 32.6% of supply (> 20%)"
    }
+  },
+  "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump": {
+   "ts": 1796653873.4698014,
+   "res": {
+    "bundler_pct": 2.63,
+    "max_cluster_pct": 15.82,
+    "status": "pass",
+    "reason": "13b ok: bundlers 2.6%, largest cluster 15.8% (0 pool/exchange/vesting cluster(s) ignored)"
+   }
   }
  },
  "stamps": [
-  1796572886.686074
+  1796653873.0904381,
+  1796653873.2641056
  ],
- "quota_remaining": 932
+ "quota_remaining": 927
 }
