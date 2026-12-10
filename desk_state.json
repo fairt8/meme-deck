@@ -1,9 +1,9 @@
 {
- "runs": 6493,
- "last_scan_ts": 1796779846,
+ "runs": 6637,
+ "last_scan_ts": 1796866249,
  "seeded_from_box": "2026-10-20 19:27:06",
- "last_run": "2026-12-09 02:40:51",
+ "last_run": "2026-12-10 02:40:55",
  "apify_day": "2026-12-09",
  "apify_fetches": 20,
- "last_report_date": "2026-12-08"
+ "last_report_date": "2026-12-09"
 }
