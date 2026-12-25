@@ -1,19 +1,28 @@
 {
  "month": "2026-12",
- "calls": 481,
+ "calls": 483,
  "cache": {
-  "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump": {
-   "ts": 1798004276.1100235,
+  "G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump": {
+   "ts": 1798087084.0608459,
    "res": {
-    "bundler_pct": 3.55,
+    "bundler_pct": 22.62,
+    "status": "kill",
+    "max_cluster_pct": null,
+    "reason": "13b: bundlers hold 22.6% of supply (> 20%)"
+   }
+  },
+  "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": {
+   "ts": 1798090687.7709396,
+   "res": {
+    "bundler_pct": 16.9,
     "status": "pass",
-    "max_cluster_pct": "<=15.84",
-    "reason": "13b ok: bundlers 3.5%, all clusters 15.8% total"
+    "max_cluster_pct": "<=3.50",
+    "reason": "13b ok: bundlers 16.9%, all clusters 3.5% total"
    }
   }
  },
  "stamps": [
-  1798004275.9532063
+  1798090687.5739658
  ],
- "quota_remaining": 826
+ "quota_remaining": 811
 }
